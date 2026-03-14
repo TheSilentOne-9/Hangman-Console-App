@@ -19,8 +19,7 @@ As a refactoring project, several core engineering improvements were made to the
 
 ## 💻 Installation & Usage
 
-1. Clone the repository to your local machine:
-   `git clone https://github.com/yourusername/hangman-console-app.git`
-2. Open the `.sln` (Solution) file using Visual Studio.
-3. Press `F5` or click the **Start** button to run the game.
+1. Clone the repository to your local machine.
+2. Open the `.sln` file using Visual Studio.
+3. Press `F5` to run the game.
 
