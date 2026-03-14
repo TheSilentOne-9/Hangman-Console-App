@@ -1,0 +1,14 @@
+C:\Users\EREN\Desktop\games\hangman2\hangmanRemake\bin\Debug\net10.0\hangmanRemake.exe
+C:\Users\EREN\Desktop\games\hangman2\hangmanRemake\bin\Debug\net10.0\hangmanRemake.deps.json
+C:\Users\EREN\Desktop\games\hangman2\hangmanRemake\bin\Debug\net10.0\hangmanRemake.runtimeconfig.json
+C:\Users\EREN\Desktop\games\hangman2\hangmanRemake\bin\Debug\net10.0\hangmanRemake.dll
+C:\Users\EREN\Desktop\games\hangman2\hangmanRemake\bin\Debug\net10.0\hangmanRemake.pdb
+C:\Users\EREN\Desktop\games\hangman2\hangmanRemake\obj\Debug\net10.0\hangmanRemake.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EREN\Desktop\games\hangman2\hangmanRemake\obj\Debug\net10.0\hangmanRemake.AssemblyInfoInputs.cache
+C:\Users\EREN\Desktop\games\hangman2\hangmanRemake\obj\Debug\net10.0\hangmanRemake.AssemblyInfo.cs
+C:\Users\EREN\Desktop\games\hangman2\hangmanRemake\obj\Debug\net10.0\hangmanRemake.csproj.CoreCompileInputs.cache
+C:\Users\EREN\Desktop\games\hangman2\hangmanRemake\obj\Debug\net10.0\hangmanRemake.dll
+C:\Users\EREN\Desktop\games\hangman2\hangmanRemake\obj\Debug\net10.0\refint\hangmanRemake.dll
+C:\Users\EREN\Desktop\games\hangman2\hangmanRemake\obj\Debug\net10.0\hangmanRemake.pdb
+C:\Users\EREN\Desktop\games\hangman2\hangmanRemake\obj\Debug\net10.0\hangmanRemake.genruntimeconfig.cache
+C:\Users\EREN\Desktop\games\hangman2\hangmanRemake\obj\Debug\net10.0\ref\hangmanRemake.dll
