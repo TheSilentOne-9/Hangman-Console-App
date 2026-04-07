@@ -1,8 +1,8 @@
 # Hangman-Console-App
-Hangman Console App: A ground-up remake of one of my very first coding projects, now updated with clean code and modern C# practices.
+Hangman Console App: A text-based game developed with clean code and modern C# practices.
 
 ## 📌 Overview
-This is a text-based, console application remake of the classic Hangman game, themed around popular movie titles. Originally created as an early amateur project, it has been entirely rewritten from the ground up to demonstrate modern C# programming principles, clean code, and efficient data structures.
+This is a text-based console application of the classic Hangman game, themed around popular movie titles. The project is built to demonstrate modern C# programming principles, clean code architecture, and efficient data structures.
 
 ## 🚀 Features
 * **Classic Gameplay:** Guess the hidden movie titles letter by letter.
